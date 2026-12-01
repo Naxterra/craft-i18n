@@ -345,7 +345,7 @@
 	Already trusted	Bereits vertrauenswürdig
 	Also	Außerdem
 	Also recognize pages that already have text	Auch Seiten erkennen, die bereits Text enthalten
-	Alt combinations can't be shortcuts. Try Ctrl or Shift.	Alt-Kombinationen können keine Tastenkürzel sein. Versuchen Sie Strg oder Umschalt.
+	Alt combinations can't be shortcuts. Try Ctrl or Shift.	Alt-Kombinationen können keine Tastenkürzel sein. Versuchen Sie Strg oder Shift.
 	Alternate Text	Alternativtext
 	Alternate text	Alternativtext
 	alternate text hides an annotation inside it	der Alternativtext verdeckt eine darin enthaltene Anmerkung
@@ -1205,14 +1205,14 @@ key	Delete	Entf
 	Downsample to	Herunterrechnen auf
 	DPI sets the printed page size without resampling the image.	Die DPI bestimmt die gedruckte Seitengröße, ohne das Bild neu zu berechnen.
 	Drag a field to move it, or select it and press {up} or {down}.	Ziehen Sie ein Feld, um es zu verschieben, oder wählen Sie es aus und drücken Sie {up} oder {down}.
-	Drag a guide out of a ruler onto a page; hold Shift as you drop it to put it on every page. Drag it back onto a ruler to remove it, or right-click it for its colour, thickness and label. Guides and the grid are never saved in the PDF.	Ziehen Sie eine Hilfslinie aus einem Lineal auf eine Seite; halten Sie beim Loslassen Umschalt gedrückt, um sie auf alle Seiten zu legen. Ziehen Sie sie zurück ins Lineal, um sie zu entfernen, oder klicken Sie sie mit rechts an für Farbe, Stärke und Beschriftung. Hilfslinien und Raster werden nie im PDF gespeichert.
+	Drag a guide out of a ruler onto a page; hold Shift as you drop it to put it on every page. Drag it back onto a ruler to remove it, or right-click it for its colour, thickness and label. Guides and the grid are never saved in the PDF.	Ziehen Sie eine Hilfslinie aus einem Lineal auf eine Seite; halten Sie beim Loslassen Shift gedrückt, um sie auf alle Seiten zu legen. Ziehen Sie sie zurück ins Lineal, um sie zu entfernen, oder klicken Sie sie mit rechts an für Farbe, Stärke und Beschriftung. Hilfslinien und Raster werden nie im PDF gespeichert.
 	Drag a guide to move it. Drag it back onto a ruler, or off the page, to remove it.	Ziehen Sie eine Hilfslinie, um sie zu verschieben. Ziehen Sie sie zurück ins Lineal oder neben die Seite, um sie zu entfernen.
 	Drag a point to reshape the line. Delete removes it.	Ziehen Sie einen Punkt, um die Linie umzuformen. Mit Entf wird sie gelöscht.
 	Drag a rectangle around the area to copy	Ziehen Sie ein Rechteck um den zu kopierenden Bereich
 	Drag a rectangle around the area to print	Ziehen Sie ein Rechteck um den zu druckenden Bereich
 	Drag a rectangle on a page to crop it; double-click a page for Set Page Boxes	Ziehen Sie ein Rechteck auf einer Seite auf, um sie zuzuschneiden; doppelklicken Sie auf eine Seite für „Seitenrahmen festlegen“
 	Drag a rectangle to create a link; double-click a link to edit it	Ziehen Sie ein Rechteck auf, um einen Link zu erstellen; doppelklicken Sie auf einen Link, um ihn zu bearbeiten
-	Drag from a ruler onto a page to place a guide: from the top ruler for a horizontal one, from the left ruler for a vertical one. Hold Shift as you drop it to put it on every page.	Ziehen Sie aus einem Lineal auf eine Seite, um eine Hilfslinie zu setzen: aus dem oberen Lineal eine waagerechte, aus dem linken eine senkrechte. Halten Sie beim Loslassen Umschalt gedrückt, um sie auf alle Seiten zu legen.
+	Drag from a ruler onto a page to place a guide: from the top ruler for a horizontal one, from the left ruler for a vertical one. Hold Shift as you drop it to put it on every page.	Ziehen Sie aus einem Lineal auf eine Seite, um eine Hilfslinie zu setzen: aus dem oberen Lineal eine waagerechte, aus dem linken eine senkrechte. Halten Sie beim Loslassen Shift gedrückt, um sie auf alle Seiten zu legen.
 	Drag hotbar	Schnellleiste ziehen
 	Drag on the preview to choose a region. An empty selection scans the whole area.	Ziehen Sie in der Vorschau einen Bereich auf. Eine leere Auswahl scannt die ganze Fläche.
 	Drag the corners onto the document's edges, then choose Enhance page.	Ziehen Sie die Ecken auf die Kanten des Dokuments und wählen Sie dann „Seite verbessern“.
@@ -1222,8 +1222,8 @@ key	Delete	Entf
 	Drag to move; double-click to put it back	Zum Verschieben ziehen; Doppelklick zum Zurücksetzen
 	Drag to orbit. Right or middle drag pans. Scroll zooms. Click the model to measure.	Ziehen zum Drehen. Ziehen mit rechter oder mittlerer Taste schwenkt. Scrollen zoomt. Klicken Sie zum Messen auf das Modell.
 	Drag to reorder	Ziehen zum Umsortieren
-	Drag to rotate · Shift: 15° steps · Tab while dragging: quarter turns	Ziehen zum Drehen · Umschalt: 15°-Schritte · Tab beim Ziehen: Vierteldrehungen
-	Drag to rotate. Hold Shift for 15° steps; Esc cancels.	Zum Drehen ziehen. Umschalt: 15°-Schritte; Esc: abbrechen.
+	Drag to rotate · Shift: 15° steps · Tab while dragging: quarter turns	Ziehen zum Drehen · Shift: 15°-Schritte · Tab beim Ziehen: Vierteldrehungen
+	Drag to rotate. Hold Shift for 15° steps; Esc cancels.	Zum Drehen ziehen. Shift: 15°-Schritte; Esc: abbrechen.
 	Draw a cloud	Wolke zeichnen
 	Draw a line	Linie zeichnen
 	Draw a polygon	Polygon zeichnen
@@ -1438,7 +1438,7 @@ key	Esc	Esc
 	Extracted 1 page	1 Seite extrahiert
 	Extracted {n} pages	{n} Seiten extrahiert
 	Eye strain background: {mode} (click to cycle, right-click for tint settings)	Augenschonender Hintergrund: {mode} (Klicken zum Wechseln, Rechtsklick für Farbton-Einstellungen)
-	F8: next word to review; Shift+F8 goes back	F8: nächstes zu prüfendes Wort; Umschalt+F8 geht zurück
+	F8: next word to review; Shift+F8 goes back	F8: nächstes zu prüfendes Wort; Shift+F8 geht zurück
 	Failed	Fehlgeschlagen
 scroll speed	Fast	Schnell
 	Fast Web View	Schnelle Webanzeige
@@ -3361,12 +3361,12 @@ calendar weekday	Sa	Sa
 	Sheets	Tabellenblätter
 	Sheets printed: {done} of {total}	Gedruckte Blätter: {done} von {total}
 	Sheets printed: {n}	Gedruckte Blätter: {n}
-key	Shift	Umschalt
-	Shift constrains to 45 degrees. Backspace removes a vertex. Escape cancels.	Umschalt beschränkt auf 45-Grad-Schritte. Rücktaste entfernt einen Eckpunkt. Esc bricht ab.
+key	Shift	Shift
+	Shift constrains to 45 degrees. Backspace removes a vertex. Escape cancels.	Shift beschränkt auf 45-Grad-Schritte. Rücktaste entfernt einen Eckpunkt. Esc bricht ab.
 	Shift drags freely	Mit Shift frei ziehen
-	Shift+F8: the previous word to review	Umschalt+F8: das vorherige zu prüfende Wort
-	Shift- or Ctrl/Command-click to select several fields.	Mit Umschalt- oder Strg/Befehl-Klick mehrere Felder auswählen.
-	Shift-click to select several objects. Drag empty space to select an area.	Mit Umschalt-Klick mehrere Objekte auswählen. In einem leeren Bereich ziehen, um einen Auswahlrahmen aufzuziehen.
+	Shift+F8: the previous word to review	Shift+F8: das vorherige zu prüfende Wort
+	Shift- or Ctrl/Command-click to select several fields.	Mit Shift- oder Strg/Befehl-Klick mehrere Felder auswählen.
+	Shift-click to select several objects. Drag empty space to select an area.	Mit Shift-Klick mehrere Objekte auswählen. In einem leeren Bereich ziehen, um einen Auswahlrahmen aufzuziehen.
 	ships in milestone {m}	erscheint mit Meilenstein {m}
 	Shortcut	Tastenkürzel
 	Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	Eine einfache Titelleiste für die Fensterschaltflächen statt der Tableiste anzeigen. GNOME zeichnet für Apps keine Titelleisten, daher folgt diese nicht seinem Design.
